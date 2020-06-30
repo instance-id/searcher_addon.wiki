@@ -1,5 +1,5 @@
 __Searcher__   
--| [ ArtStation](https://as.instance.id/store/Kx1v/searcher-houdini-search-everwhere-addon) (preferred :thumbsup:)  
+-| [ ArtStation](http://searcher.instance.id) (preferred :thumbsup:)  
 -| [ GumRoad](https://gum.co/searcher)  
 -| [ Website](https://instance.id/searcher)  
 
