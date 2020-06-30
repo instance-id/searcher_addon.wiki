@@ -1,6 +1,5 @@
 __Searcher__   
--| [ ArtStation](http://searcher.instance.id) (preferred :thumbsup:)  
--| [ GumRoad](https://gum.co/searcher)  
+-| [ Purchase](http://searcher.instance.id)
 -| [ Website](https://instance.id/searcher)  
 
 __instance.id__  
